@@ -1,0 +1,13 @@
+# Simulation outputs (Xcelium)
+03_sim/xcelium.d/
+03_sim/wave.shm/
+03_sim/xrun.*
+03_sim/*.log
+
+# General logs / history
+*.log
+*.history
+*.ts
+
+# Editor
+.vscode/

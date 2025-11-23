@@ -1,0 +1,18 @@
+-sv
+-timescale 1ns/100ps
+# TESTBENCH FILES
+./../01_bench/driver.sv
+./../01_bench/scoreboard.sv
+./../01_bench/tbench.sv
+./../01_bench/tlib.svh
+# SOURCE CODE FILES
+./../00_src/alu.sv
+./../00_src/addsub32.sv
+./../00_src/brc.sv
+./../00_src/ctrl_unit.sv
+./../00_src/imm_gen.sv
+./../00_src/instruction_memory.sv
+./../00_src/lsu.sv
+./../00_src/memory.sv
+./../00_src/regfile.sv
+./../00_src/single_cycle.sv
